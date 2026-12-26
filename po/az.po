@@ -1,0 +1,352 @@
+# Azerbaijani translation for gnome-shell-extensions.
+# Copyright (C) 2026 gnome-shell-extensions's COPYRIGHT HOLDER
+# This file is distributed under the same license as the gnome-shell-extensions package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-shell-extensions gnome-50\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-shell-extensions/issues\n"
+"POT-Creation-Date: 2026-09-16 10:35+0000\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/gnome-classic.desktop.in:2
+msgid "GNOME Classic"
+msgstr "GNOME Klassik"
+
+#: data/gnome-classic.desktop.in:3
+msgid "This session logs you into GNOME Classic"
+msgstr "Bu seans sizi GNOME Klassik mühitinə daxil edir"
+
+#: extensions/apps-menu/extension.js:115
+msgid "Favorites"
+msgstr "Sevimlilər"
+
+#: extensions/apps-menu/extension.js:386
+msgid "Apps"
+msgstr "Tətbiqlər"
+
+#: extensions/auto-move-windows/org.gnome.shell.extensions.auto-move-windows.gschema.xml:12
+msgid "Application and workspace list"
+msgstr "Tətbiq və iş sahəsi siyahısı"
+
+#: extensions/auto-move-windows/org.gnome.shell.extensions.auto-move-windows.gschema.xml:13
+msgid "A list of strings, each containing an application id (desktop file name), followed by a colon and the workspace number"
+msgstr "Hər biri tətbiq identifikatorundan (desktop faylının adı), iki nöqtədən və iş sahəsinin nömrəsindən ibarət sətirlər siyahısı"
+
+#: extensions/auto-move-windows/prefs.js:157
+msgid "Workspace Rules"
+msgstr "İş sahəsi qaydaları"
+
+#: extensions/auto-move-windows/prefs.js:312
+msgid "Add Rule"
+msgstr "Qayda əlavə et"
+
+#. TRANSLATORS: %s is the filesystem name
+#: extensions/drive-menu/extension.js:123 extensions/places-menu/placeDisplay.js:186
+#, javascript-format
+msgid "Ejecting drive “%s” failed:"
+msgstr "“%s” diskini çıxarmaq mümkün olmadı:"
+
+#: extensions/drive-menu/extension.js:142
+msgid "Removable devices"
+msgstr "Çıxarıla bilən cihazlar"
+
+#: extensions/drive-menu/extension.js:164
+msgid "Open Files"
+msgstr "Fayllar tətbiqini aç"
+
+#: extensions/native-window-placement/org.gnome.shell.extensions.native-window-placement.gschema.xml:11
+msgid "Use more screen for windows"
+msgstr "Pəncərələr üçün ekranın daha çox hissəsindən istifadə et"
+
+#: extensions/native-window-placement/org.gnome.shell.extensions.native-window-placement.gschema.xml:12
+msgid "Try to use more screen for placing window thumbnails by adapting to screen aspect ratio, and consolidating them further to reduce the bounding box. This setting applies only with the natural placement strategy."
+msgstr "Ekranın tərəflər nisbətinə uyğunlaşaraq və əhatə sahəsini kiçiltmək üçün onları daha sıx yerləşdirərək pəncərə miniatürlərinin yerləşdirilməsində ekranın daha çox hissəsindən istifadə etməyə çalışır. Bu tənzimləmə yalnız təbii yerləşdirmə strategiyası ilə tətbiq olunur."
+
+#: extensions/native-window-placement/org.gnome.shell.extensions.native-window-placement.gschema.xml:17
+msgid "Place window captions on top"
+msgstr "Pəncərə başlıqlarını yuxarıda yerləşdir"
+
+#: extensions/native-window-placement/org.gnome.shell.extensions.native-window-placement.gschema.xml:18
+msgid "If true, place window captions on top the respective thumbnail, overriding shell default of placing it at the bottom. Changing this setting requires restarting the shell to have any effect."
+msgstr "true olduqda, pəncərə başlıqları qabığın standart olaraq aşağıda yerləşdirməsi əvəzinə müvafiq miniatürün yuxarısında yerləşdirilir. Bu tənzimləmənin təsir etməsi üçün qabıq yenidən başladılmalıdır."
+
+#: extensions/places-menu/extension.js:75 extensions/places-menu/extension.js:78
+msgid "Places"
+msgstr "Yerlər"
+
+#: extensions/places-menu/placeDisplay.js:52
+#, javascript-format
+msgid "Failed to launch “%s”"
+msgstr "“%s” tətbiqini başlatmaq mümkün olmadı"
+
+#: extensions/places-menu/placeDisplay.js:67
+#, javascript-format
+msgid "Failed to mount volume for “%s”"
+msgstr "“%s” üçün disk bölməsini qoşmaq mümkün olmadı"
+
+#: extensions/places-menu/placeDisplay.js:314
+msgid "Home"
+msgstr "Ev"
+
+#: extensions/places-menu/placeDisplay.js:320
+msgid "Recent"
+msgstr "Ən son"
+
+#: extensions/places-menu/placeDisplay.js:326
+msgid "Starred"
+msgstr "Ulduzlu"
+
+#: extensions/places-menu/placeDisplay.js:346
+msgid "Network"
+msgstr "Şəbəkə"
+
+#: extensions/places-menu/placeDisplay.js:353
+msgid "Trash"
+msgstr "Zibil qutusu"
+
+#: extensions/screenshot-window-sizer/org.gnome.shell.extensions.screenshot-window-sizer.gschema.xml:14
+msgid "Cycle Screenshot Sizes"
+msgstr "Ekran görüntüsü ölçüləri arasında keç"
+
+#: extensions/screenshot-window-sizer/org.gnome.shell.extensions.screenshot-window-sizer.gschema.xml:18
+msgid "Cycle Screenshot Sizes Backward"
+msgstr "Ekran görüntüsü ölçüləri arasında geriyə keç"
+
+#: extensions/system-monitor/extension.js:133
+msgid "CPU stats"
+msgstr "CPU statistikası"
+
+#: extensions/system-monitor/extension.js:157
+msgid "Memory stats"
+msgstr "Yaddaş statistikası"
+
+#: extensions/system-monitor/extension.js:175
+msgid "Swap stats"
+msgstr "Mübadilə yaddaşı statistikası"
+
+#: extensions/system-monitor/extension.js:334
+msgid "Upload stats"
+msgstr "Göndərmə statistikası"
+
+#: extensions/system-monitor/extension.js:348
+msgid "Download stats"
+msgstr "Endirmə statistikası"
+
+#: extensions/system-monitor/extension.js:363
+msgid "System stats"
+msgstr "Sistem statistikası"
+
+#: extensions/system-monitor/extension.js:413
+msgid "Show"
+msgstr "Göstər"
+
+#: extensions/system-monitor/extension.js:415
+msgid "CPU"
+msgstr "CPU"
+
+#: extensions/system-monitor/extension.js:417
+msgid "Memory"
+msgstr "Yaddaş"
+
+#: extensions/system-monitor/extension.js:419
+msgid "Swap"
+msgstr "Mübadilə yaddaşı"
+
+#: extensions/system-monitor/extension.js:421
+msgid "Upload"
+msgstr "Göndər"
+
+#: extensions/system-monitor/extension.js:423
+msgid "Download"
+msgstr "Endir"
+
+#: extensions/system-monitor/extension.js:428
+msgid "Open System Monitor"
+msgstr "Sistem monitorunu aç"
+
+#: extensions/system-monitor/schemas/org.gnome.shell.extensions.system-monitor.gschema.xml:12
+msgid "Show CPU usage"
+msgstr "CPU istifadəsini göstər"
+
+#: extensions/system-monitor/schemas/org.gnome.shell.extensions.system-monitor.gschema.xml:16
+msgid "Show memory usage"
+msgstr "Yaddaş istifadəsini göstər"
+
+#: extensions/system-monitor/schemas/org.gnome.shell.extensions.system-monitor.gschema.xml:20
+msgid "Show swap usage"
+msgstr "Mübadilə yaddaşı istifadəsini göstər"
+
+#: extensions/system-monitor/schemas/org.gnome.shell.extensions.system-monitor.gschema.xml:24
+msgid "Show upload"
+msgstr "Göndərməni göstər"
+
+#: extensions/system-monitor/schemas/org.gnome.shell.extensions.system-monitor.gschema.xml:28
+msgid "Show download"
+msgstr "Endirməni göstər"
+
+#: extensions/user-theme/org.gnome.shell.extensions.user-theme.gschema.xml:11
+msgid "Theme name"
+msgstr "Mövzu adı"
+
+#: extensions/user-theme/org.gnome.shell.extensions.user-theme.gschema.xml:12
+msgid "The name of the theme, to be loaded from ~/.themes/name/gnome-shell"
+msgstr "~/.themes/ad/gnome-shell qovluğundan yüklənəcək mövzunun adı"
+
+#: extensions/window-list/extension.js:97
+msgid "Close"
+msgstr "Bağla"
+
+#: extensions/window-list/extension.js:124
+msgid "Unminimize"
+msgstr "Yığılmış pəncərəni aç"
+
+#: extensions/window-list/extension.js:124
+msgid "Minimize"
+msgstr "Yığ"
+
+#: extensions/window-list/extension.js:129
+msgid "Unmaximize"
+msgstr "Əvvəlki ölçüyə qaytar"
+
+#: extensions/window-list/extension.js:129
+msgid "Maximize"
+msgstr "Böyüt"
+
+#: extensions/window-list/extension.js:707
+msgid "Minimize all"
+msgstr "Hamısını yığ"
+
+#: extensions/window-list/extension.js:714
+msgid "Unminimize all"
+msgstr "Yığılmışların hamısını aç"
+
+#: extensions/window-list/extension.js:721
+msgid "Maximize all"
+msgstr "Hamısını böyüt"
+
+#: extensions/window-list/extension.js:728
+msgid "Unmaximize all"
+msgstr "Hamısını əvvəlki ölçüyə qaytar"
+
+#: extensions/window-list/extension.js:735
+msgid "Close all"
+msgstr "Hamısını bağla"
+
+#: extensions/window-list/extension.js:987 extensions/window-list/prefs.js:23
+msgid "Window List"
+msgstr "Pəncərə siyahısı"
+
+#: extensions/window-list/org.gnome.shell.extensions.window-list.gschema.xml:18
+msgid "When to group windows"
+msgstr "Pəncərələrin nə vaxt qruplaşdırılacağı"
+
+#: extensions/window-list/org.gnome.shell.extensions.window-list.gschema.xml:19
+msgid "Decides when to group windows from the same application on the window list. Possible values are “never”, “auto” and “always”."
+msgstr "Eyni tətbiqin pəncərələrinin pəncərə siyahısında nə vaxt qruplaşdırılacağını müəyyən edir. Mümkün dəyərlər: “never”, “auto” və “always”."
+
+#: extensions/window-list/org.gnome.shell.extensions.window-list.gschema.xml:26 extensions/window-list/prefs.js:74
+msgid "Show windows from all workspaces"
+msgstr "Bütün iş sahələrindəki pəncərələri göstər"
+
+#: extensions/window-list/org.gnome.shell.extensions.window-list.gschema.xml:27
+msgid "Whether to show windows from all workspaces or only the current one."
+msgstr "Bütün iş sahələrindəki pəncərələrin, yoxsa yalnız cari iş sahəsindəkilərin göstəriləcəyi."
+
+#: extensions/window-list/org.gnome.shell.extensions.window-list.gschema.xml:33
+msgid "Show the window list on all monitors"
+msgstr "Pəncərə siyahısını bütün monitorlarda göstər"
+
+#: extensions/window-list/org.gnome.shell.extensions.window-list.gschema.xml:34
+msgid "Whether to show the window list on all connected monitors or only on the primary one."
+msgstr "Pəncərə siyahısının bütün qoşulmuş monitorlarda, yoxsa yalnız əsas monitorda göstəriləcəyi."
+
+#: extensions/window-list/org.gnome.shell.extensions.window-list.gschema.xml:41
+msgid "Show workspace previews in window list"
+msgstr "Pəncərə siyahısında iş sahəsi önizləmələrini göstər"
+
+#: extensions/window-list/prefs.js:41
+msgid "Window Grouping"
+msgstr "Pəncərələrin qruplaşdırılması"
+
+#: extensions/window-list/prefs.js:46
+msgid "Never group windows"
+msgstr "Pəncərələri heç vaxt qruplaşdırma"
+
+#: extensions/window-list/prefs.js:47
+msgid "Group windows when space is limited"
+msgstr "Yer məhdud olduqda pəncərələri qruplaşdır"
+
+#: extensions/window-list/prefs.js:48
+msgid "Always group windows"
+msgstr "Pəncərələri həmişə qruplaşdır"
+
+#: extensions/window-list/prefs.js:68
+msgid "Show on all monitors"
+msgstr "Bütün monitorlarda göstər"
+
+#: extensions/workspace-indicator/schemas/org.gnome.shell.extensions.workspace-indicator.gschema.xml:12
+msgid "Show workspace previews in top bar"
+msgstr "Üst paneldə iş sahəsi önizləmələrini göstər"
+
+#: extensions/workspace-indicator/workspaceIndicator.js:405
+#, javascript-format
+msgid "Press %s to edit"
+msgstr "Redaktə etmək üçün %s basın"
+
+#: extensions/workspace-indicator/workspaceIndicator.js:528
+msgid "Settings"
+msgstr "Tənzimləmələr"
+
+#: extensions/workspace-indicator/workspaceIndicator.js:612
+msgid "Workspace Indicator"
+msgstr "İş sahəsi indikatoru"
+
+#: extensions/workspace-indicator/workspacePrefs.js:20
+msgid "Indicator"
+msgstr "İndikator"
+
+#: extensions/workspace-indicator/workspacePrefs.js:25
+msgid "Previews"
+msgstr "Önizləmələr"
+
+#: extensions/workspace-indicator/workspacePrefs.js:35
+msgid "Workspace Name"
+msgstr "İş sahəsinin adı"
+
+#: extensions/workspace-indicator/workspacePrefs.js:59
+msgid "Behavior"
+msgstr "Davranış"
+
+#: extensions/workspace-indicator/workspacePrefs.js:64
+msgid "Dynamic"
+msgstr "Dinamik"
+
+#: extensions/workspace-indicator/workspacePrefs.js:65
+msgid "Automatically removes empty workspaces."
+msgstr "Boş iş sahələrini avtomatik silir."
+
+#: extensions/workspace-indicator/workspacePrefs.js:75
+msgid "Fixed Number"
+msgstr "Sabit say"
+
+#: extensions/workspace-indicator/workspacePrefs.js:76
+msgid "Specify a number of permanent workspaces."
+msgstr "Daimi iş sahələrinin sayını göstərin."
+
+#: extensions/workspace-indicator/workspacePrefs.js:89
+msgid "Number of Workspaces"
+msgstr "İş sahələrinin sayı"
+
+#: extensions/workspace-indicator/workspacePrefs.js:128
+msgid "Workspaces"
+msgstr "İş sahələri"
